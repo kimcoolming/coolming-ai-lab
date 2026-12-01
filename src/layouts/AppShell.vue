@@ -46,7 +46,7 @@ function goHome() {
         </span>
 
         <div class="app-brand__text">
-          <span class="app-brand__title">Coolming AI Lab</span>
+          <span class="app-brand__title">Coolming AI Studio</span>
           <span class="app-brand__sub">Independent App Studio</span>
         </div>
       </div>
@@ -68,7 +68,7 @@ function goHome() {
           </span>
 
           <div class="app-brand__text">
-            <span class="app-brand__title">Coolming AI Lab</span>
+            <span class="app-brand__title">Coolming AI Studio</span>
             <span class="app-brand__sub">Independent App Studio</span>
           </div>
         </div>
@@ -94,7 +94,7 @@ function goHome() {
 
     <v-footer class="app-footer py-4">
       <v-container class="d-flex justify-space-between align-center flex-wrap ga-2">
-        <div class="text-caption">© {{ new Date().getFullYear() }} Coolming AI Lab</div>
+        <div class="text-caption">© {{ new Date().getFullYear() }} Coolming AI Studio</div>
         <div class="text-caption">Small Apps. Real Solutions.</div>
       </v-container>
     </v-footer>
