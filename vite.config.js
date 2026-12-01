@@ -10,9 +10,9 @@ export default defineConfig({
       registerType: "autoUpdate",
       includeAssets: ["favicon.ico"],
       manifest: {
-        name: "Coolming AI Lab",
-        short_name: "CoolmingLab",
-        description: "AI로 만들고, 기록하고, 확장하는 Coolming AI Lab",
+        name: "Coolming AI Studio",
+        short_name: "CoolmingStudio",
+        description: "일상의 문제를 해결하는 독립 앱 개발 스튜디오",
         theme_color: "#ffffff",
         background_color: "#ffffff",
         display: "standalone",
