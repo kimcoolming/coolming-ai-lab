@@ -29,7 +29,7 @@ const techStack = ["Independent", "AI-Powered", "Global"];
         </h1>
 
         <p class="home-hero__desc">
-          Coolming AI Lab은 일상의 불편함을 해결하는 디지털 제품을 연구하고 개발하는 독립 앱 스튜디오입니다.
+          Coolming AI Studio은 일상의 불편함을 해결하는 디지털 제품을 연구하고 개발하는 독립 앱 스튜디오입니다.
         </p>
 
         <div class="home-hero__actions">
@@ -52,7 +52,7 @@ const techStack = ["Independent", "AI-Powered", "Global"];
               <v-icon size="18">mdi-flask-outline</v-icon>
             </div>
             <div class="hero-stat-card__label">Studio</div>
-            <div class="hero-stat-card__value">Coolming AI Lab</div>
+            <div class="hero-stat-card__value">Coolming AI Studio</div>
             <div class="hero-stat-card__sub">독립 앱 개발 스튜디오</div>
           </div>
 
