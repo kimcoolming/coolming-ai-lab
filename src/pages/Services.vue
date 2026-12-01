@@ -6,7 +6,7 @@
     </div>
     <v-card class="ai-card mb-6" rounded="xl">
       <v-card-title>Small Apps. Real Solutions.</v-card-title>
-      <v-card-text>Coolming AI Lab은 일상의 불편함을 발견하고 실용적인 디지털 제품으로 해결하는 1인 앱 개발 스튜디오입니다. AI와 웹 기술을 활용해 누구나 쉽게 사용할 수 있는 서비스를 연구합니다.</v-card-text>
+      <v-card-text>Coolming AI Studio은 일상의 불편함을 발견하고 실용적인 디지털 제품으로 해결하는 1인 앱 개발 스튜디오입니다. AI와 웹 기술을 활용해 누구나 쉽게 사용할 수 있는 서비스를 연구합니다.</v-card-text>
     </v-card>
     <v-row>
       <v-col v-for="item in [
