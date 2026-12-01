@@ -11,9 +11,9 @@ const getInitial = (title) => {
     <!-- 페이지 헤더 -->
 
     <div class="page-header">
-      <div class="page-title">AI Lab</div>
+      <div class="page-title">Lab</div>
 
-      <div class="page-desc">바이브코딩 실험과 기록을 쌓는 공간</div>
+      <div class="page-desc">제품 개발 과정과 AI 기술 실험을 기록하는 공간</div>
     </div>
 
     <!-- 카드 목록 -->

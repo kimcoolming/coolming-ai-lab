@@ -10,9 +10,9 @@ const route = useRoute();
 const router = useRouter();
 
 const nav = [
-  { title: "AI Lab", to: "/ai-lab", icon: "mdi-flask-outline" },
-  { title: "Templates", to: "/templates", icon: "mdi-view-grid-outline" },
-  { title: "Services", to: "/services", icon: "mdi-briefcase-outline" },
+  { title: "Lab", to: "/ai-lab", icon: "mdi-flask-outline" },
+  { title: "Apps", to: "/templates", icon: "mdi-view-grid-outline" },
+  { title: "Studio", to: "/services", icon: "mdi-briefcase-outline" },
   { title: "Contact", to: "/contact", icon: "mdi-email-outline" },
 ];
 
@@ -47,7 +47,7 @@ function goHome() {
 
         <div class="app-brand__text">
           <span class="app-brand__title">Coolming AI Lab</span>
-          <span class="app-brand__sub">Build · Learn · Experiment</span>
+          <span class="app-brand__sub">Independent App Studio</span>
         </div>
       </div>
 
@@ -69,7 +69,7 @@ function goHome() {
 
           <div class="app-brand__text">
             <span class="app-brand__title">Coolming AI Lab</span>
-            <span class="app-brand__sub">AI Playground</span>
+            <span class="app-brand__sub">Independent App Studio</span>
           </div>
         </div>
       </div>
@@ -95,7 +95,7 @@ function goHome() {
     <v-footer class="app-footer py-4">
       <v-container class="d-flex justify-space-between align-center flex-wrap ga-2">
         <div class="text-caption">© {{ new Date().getFullYear() }} Coolming AI Lab</div>
-        <div class="text-caption">Vue · Vuetify · PWA</div>
+        <div class="text-caption">Small Apps. Real Solutions.</div>
       </v-container>
     </v-footer>
     <ScrollToTop />
