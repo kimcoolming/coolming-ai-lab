@@ -7,7 +7,7 @@ const getInitial = (title) => {
   return title.charAt(0).toUpperCase();
 };
 
-const techStack = ["Vue 3", "Vuetify", "SCSS", "PWA", "Vite", "GitHub Pages"];
+const techStack = ["Independent", "AI-Powered", "Global"];
 </script>
 
 <template>
@@ -20,25 +20,23 @@ const techStack = ["Vue 3", "Vuetify", "SCSS", "PWA", "Vite", "GitHub Pages"];
       <div class="home-hero__inner">
         <div class="home-hero__badge">
           <span class="home-hero__badge-dot"></span>
-          Coolming AI Lab
+          Independent App Studio
         </div>
 
         <h1 class="home-hero__title">
-          Build with AI.<br />
-          <span class="home-hero__title--gradient">Learn with AI.</span><br />
-          Experiment with AI.
+          Small Apps.<br />
+          <span class="home-hero__title--gradient">Real Solutions.</span>
         </h1>
 
         <p class="home-hero__desc">
-          AI와 함께 만들고, 기록하고, 확장하는 쿨밍의 실험실. 바이브코딩, PWA, UI 시스템, 그리고 실전형 프론트엔드
-          기록을 차곡차곡 쌓아가는 공간.
+          Coolming AI Lab은 일상의 불편함을 해결하는 디지털 제품을 연구하고 개발하는 독립 앱 스튜디오입니다.
         </p>
 
         <div class="home-hero__actions">
-          <v-btn to="/ai-lab" color="primary" size="x-large" rounded="pill" variant="flat"> Explore AI Lab </v-btn>
+          <v-btn to="/templates" color="primary" size="x-large" rounded="pill" variant="flat"> Explore Apps </v-btn>
 
-          <v-btn to="/contact" size="x-large" rounded="pill" variant="outlined" class="home-hero__outline-btn">
-            Contact
+          <v-btn to="/services" size="x-large" rounded="pill" variant="outlined" class="home-hero__outline-btn">
+            About Studio
           </v-btn>
         </div>
 
@@ -53,18 +51,18 @@ const techStack = ["Vue 3", "Vuetify", "SCSS", "PWA", "Vite", "GitHub Pages"];
             <div class="hero-stat-card__icon">
               <v-icon size="18">mdi-flask-outline</v-icon>
             </div>
-            <div class="hero-stat-card__label">Project</div>
+            <div class="hero-stat-card__label">Studio</div>
             <div class="hero-stat-card__value">Coolming AI Lab</div>
-            <div class="hero-stat-card__sub">AI 실험과 기록</div>
+            <div class="hero-stat-card__sub">독립 앱 개발 스튜디오</div>
           </div>
 
           <div class="hero-stat-card">
             <div class="hero-stat-card__icon">
               <v-icon size="18">mdi-layers-outline</v-icon>
             </div>
-            <div class="hero-stat-card__label">Stack</div>
-            <div class="hero-stat-card__value">Vue · Vuetify · PWA</div>
-            <div class="hero-stat-card__sub">구조부터 배포까지</div>
+            <div class="hero-stat-card__label">Products</div>
+            <div class="hero-stat-card__value">Everyday Apps</div>
+            <div class="hero-stat-card__sub">생활 속 문제 해결</div>
           </div>
 
           <div class="hero-stat-card">
@@ -72,15 +70,15 @@ const techStack = ["Vue 3", "Vuetify", "SCSS", "PWA", "Vite", "GitHub Pages"];
               <v-icon size="18">mdi-rocket-launch-outline</v-icon>
             </div>
             <div class="hero-stat-card__label">Focus</div>
-            <div class="hero-stat-card__value">Vibe Coding</div>
-            <div class="hero-stat-card__sub">만들면서 배우는 흐름</div>
+            <div class="hero-stat-card__value">Global</div>
+            <div class="hero-stat-card__sub">국경 없는 디지털 제품</div>
           </div>
         </div>
       </div>
     </section>
 
     <section class="home-section">
-      <div class="section-title">Latest AI Lab</div>
+      <div class="section-title">Latest from the Lab</div>
 
       <v-row>
         <v-col v-for="post in latestPosts" :key="post.id" cols="12" md="4">
@@ -126,7 +124,7 @@ const techStack = ["Vue 3", "Vuetify", "SCSS", "PWA", "Vite", "GitHub Pages"];
                 </div>
               </template>
 
-              <v-card-title>AI Lab</v-card-title>
+              <v-card-title>Lab</v-card-title>
             </v-card-item>
 
             <v-card-text> AI 실험과 바이브코딩 기록을 차근차근 정리하는 공간 </v-card-text>
@@ -142,10 +140,10 @@ const techStack = ["Vue 3", "Vuetify", "SCSS", "PWA", "Vite", "GitHub Pages"];
                 </div>
               </template>
 
-              <v-card-title>Templates</v-card-title>
+              <v-card-title>Apps</v-card-title>
             </v-card-item>
 
-            <v-card-text> 앞으로 확장할 UI 템플릿과 구조 자산을 모아둘 공간 </v-card-text>
+            <v-card-text> 일상을 위한 디지털 제품과 출시 소식 </v-card-text>
           </v-card>
         </v-col>
 
@@ -158,10 +156,10 @@ const techStack = ["Vue 3", "Vuetify", "SCSS", "PWA", "Vite", "GitHub Pages"];
                 </div>
               </template>
 
-              <v-card-title>AI Tools</v-card-title>
+              <v-card-title>Studio</v-card-title>
             </v-card-item>
 
-            <v-card-text> AI 개발 흐름, 도구, 실전 활용 아이디어를 정리하는 영역 </v-card-text>
+            <v-card-text> 스튜디오의 방향과 제품 개발 원칙 </v-card-text>
           </v-card>
         </v-col>
       </v-row>
