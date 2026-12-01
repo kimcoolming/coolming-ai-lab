@@ -1,5 +1,15 @@
-# Vue 3 + Vite
+# Coolming AI Studio
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Independent App Studio — Small Apps. Real Solutions.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+일상의 불편함을 해결하는 디지털 제품을 개발하는 독립 앱 스튜디오.
+
+## Development
+
+```bash
+npm install
+npm run dev
+npm run build
+```
+
+Vue 3 · Vite · Vuetify · SCSS · PWA
